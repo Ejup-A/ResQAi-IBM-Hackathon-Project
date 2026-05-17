@@ -1,0 +1,44 @@
+# ========== ENV FILES ==========
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+
+# ========== BACKEND (Spring Boot / Java) ==========
+RESQAI/target/
+*.class
+*.jar
+*.war
+*.log
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# ========== FRONTEND (React/Vite) ==========
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/build/
+
+# env (frontend)
+frontend/.env
+frontend/.env.*
+
+# logs
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ========== SECURITY ==========
+**/application.yml
+!**/application.example.yml
